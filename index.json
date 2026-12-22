@@ -20,6 +20,16 @@
         "configVersion": "2026.12.22.2259",
         "requiresValuePattern": true
       }
+    ],
+    "firefox": [
+      {
+        "minMajor": 162,
+        "maxMajor": 999,
+        "file": "configs/firefox/firefox-162plus.cfg",
+        "sha256": "01cd9db33698afc8a013c0701833c65b2bccf9521ae82f1376ae724d742fde2b",
+        "configVersion": "2026.12.22.2301",
+        "requiresValuePattern": true
+      }
     ]
   }
 }

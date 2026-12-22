@@ -10,6 +10,16 @@
         "configVersion": "2026.12.22.2239",
         "requiresValuePattern": true
       }
+    ],
+    "chrome": [
+      {
+        "minMajor": 159,
+        "maxMajor": 999,
+        "file": "configs/chrome/chrome-159plus.cfg",
+        "sha256": "c3fb3b2e821327fad15a5878145595bdcecf8ae3f5a430059dbfe29d04e1bc48",
+        "configVersion": "2026.12.22.2259",
+        "requiresValuePattern": true
+      }
     ]
   }
 }

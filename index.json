@@ -9,6 +9,14 @@
         "sha256": "3c7ab699645881705c0ec5e35e9ebf949db2ea628b92fdfd1beb565bc4d2ba77",
         "configVersion": "2026.12.22.2239",
         "requiresValuePattern": true
+      },
+      {
+        "minMajor": 159,
+        "maxMajor": 999,
+        "file": "configs/msedge/msedge-159plus.cfg",
+        "sha256": "468faf16c6c6893f96bea4b4dc647d849ed15dd9d5ee5abb68ab819f1a5ceadd",
+        "configVersion": "2026.12.22.2302",
+        "requiresValuePattern": true
       }
     ],
     "chrome": [
